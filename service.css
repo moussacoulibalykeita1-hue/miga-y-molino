@@ -1,0 +1,26 @@
+.showcase{position:relative;isolation:isolate;overflow:hidden;text-align:center;color:#35251e;background:var(--field,#e7bf96);transition:background .85s;min-height:650px;display:grid;align-items:end;padding:290px 20px 34px}
+.stone{position:absolute;z-index:-2;top:0;left:50%;width:min(84vw,870px);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-69%);background:repeating-linear-gradient(145deg,transparent 0 75px,#a69d8d55 77px,transparent 81px),linear-gradient(112deg,#c9c1b3,#fff9ea 45%,#cfc8bb);box-shadow:0 16px 28px #41302038}
+#plates{position:absolute;inset:0;pointer-events:none}.plate{position:absolute;left:50%;top:12px;width:clamp(100px,22vw,240px);aspect-ratio:1;border:9px solid #f5ece0;border-radius:50%;background-color:#c29773;background-position:center;background-size:cover;box-shadow:4px 12px 20px #35251e45;transition:transform .85s cubic-bezier(.32,.72,.23,1),opacity .75s}
+.turn-controls{position:absolute;inset:16px 18px auto;display:flex;gap:8px;justify-content:space-between;z-index:2}.turn-controls button,.show-copy button{background:#fff9e9;color:#35251e;border:1px solid #35251e;padding:9px 16px;border-radius:4px;min-height:44px}
+.show-copy{position:relative}.show-copy small{letter-spacing:.15em;text-transform:uppercase}.show-copy h1{font:900 clamp(46px,8vw,115px)/1 system-ui;letter-spacing:-.075em;margin:9px 0}.show-copy h2{font-size:clamp(24px,3vw,42px);margin:8px}.show-copy p{margin:8px auto 16px}.show-copy button{background:#35251e;color:white}
+#fulfill label,#signin label{display:grid;gap:4px;margin:12px 0}#fulfill select,#fulfill input,#signin input,#tables select{font:inherit;padding:10px;border:1px solid #a39685;background:#fffcf5;color:#30271f;border-radius:4px}#staff summary{cursor:pointer;font-size:1.35rem;font-weight:700}#signin{max-width:420px}#desk header,.dish{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}#tables{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}#tables article{border:1px solid #b7a995;background:#faf6ef;padding:18px}#tables button,#tables select{margin:6px 4px 0 0}#fulfill [hidden],[hidden]{display:none!important}
+@media(max-width:600px){.showcase{min-height:540px;padding-top:215px}.plate{top:46px}.show-copy h1{font-size:clamp(46px,11vw,68px)}}
+@media(prefers-reduced-motion:reduce){.plate,.showcase{transition:none}}
+@media print{body>*:not(#bill){display:none!important}#bill{display:block!important;color:black;padding:24px}}
+
+body:not(.staff-page){background:#faf4e9;color:#37291f}
+body:not(.staff-page) .masthead,body:not(.staff-page) #contenido{max-width:none;width:100%;margin:0 auto}
+.masthead nav{max-width:1180px;margin:auto}
+#contenido .showcase{background:linear-gradient(to bottom,var(--field,#e8c09b) 0%,var(--field,#e8c09b) 53%,#faf4e9 100%);min-height:clamp(580px,78vh,810px)}
+.showcase .stone{border:3px solid #fff4d9;box-shadow:0 12px 0 #c6baaa,0 30px 42px #70533635}
+.showcase .plate{border:0;background:none;box-shadow:none;width:clamp(155px,28vw,340px);aspect-ratio:1;filter:drop-shadow(3px 14px 8px #51341f42)}
+.plate canvas{width:100%;height:100%;display:block}
+.showcase .turn-controls{z-index:15;pointer-events:none}.turn-controls button{pointer-events:auto}
+#contenido .show-copy{z-index:14;pointer-events:none}.show-copy button{pointer-events:auto}
+#contenido .show-copy h1{font-family:Georgia,serif;font-weight:700;font-style:italic;letter-spacing:-.08em}
+#contenido>:is(#carta,#horno,#visita,#reservas,#preguntas){width:min(1120px,92%);margin:0 auto;border-radius:0;background:transparent;color:#37291f;box-shadow:none;border:0;border-bottom:1px solid #cfbfaa;padding:clamp(32px,5vw,68px) 0}
+#contenido :is(#horno,#visita,#reservas,#preguntas) :is(h2,p,dt,dd,summary,a){color:inherit}
+#contenido :is(.menu-board,.menu-item){background:transparent;box-shadow:none;border-radius:0}
+#contenido .basket{background:#f0e6d7;color:#37291f;border:1px solid #d5c3aa;box-shadow:none}
+.staff-page{background:#efeee8;color:#292e29;min-height:100vh;padding:32px 0}.staff-page main{max-width:1150px}.staff-page #staff{margin-top:24px;padding:24px;background:#fffdf8}.staff-page h1{font:600 clamp(34px,6vw,64px)/1.1 Georgia,serif}
+.showcase .product-shot{width:100%;height:100%;background-image:url("productos.png");background-size:300% 200%;background-repeat:no-repeat}

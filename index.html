@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="miga-polish.css">
   <link rel="stylesheet" href="miga-editorial.css">
   <link rel="stylesheet" href="miga-experience.css">
+<link rel="stylesheet" href="service.css">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -23,15 +24,11 @@
     </nav>
   </header>
   <main class="wrap" id="contenido">
-    <section class="hero" data-enter>
-      <div class="hero-copy">
-        <h1>Café, pan<br>y mantequilla.</h1>
-        <p class="hero-description">Espresso recién molido, pan de masa madre y croissants de mantequilla. Para tomar aquí o llevar.</p>
-        <a class="menu-cta" href="#carta">Ver la carta</a>
-      </div>
-      <figure><img fetchpriority="high" src="https://images.unsplash.com/photo-1546020037-0a343efa835a?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Croissants y una taza de café"></figure>
+    <section class="showcase" aria-label="Carrusel de productos">
+      <div class="stone" aria-hidden="true"></div><div id="plates" aria-hidden="true"></div>
+      <div class="turn-controls"><button id="prev" aria-label="Producto anterior">←</button><button id="play">Pausar</button><button id="next" aria-label="Producto siguiente">→</button></div>
+      <div class="show-copy"><small id="course"></small><h1>Miga &amp; Molino</h1><h2 id="feature"></h2><p id="tasting"></p><button id="feature-add"></button></div>
     </section>
-    <nav class="section-nav" aria-label="Secciones"><a href="#carta">Carta</a><a href="#horno">Del horno</a><a href="#visita">Horarios</a><a href="#reservas">Reservas</a><a href="#preguntas">Preguntas</a></nav>
     <section id="carta" class="section">
       <div class="section-heading"><h2>La carta</h2><p>Filtra por categoría o busca un producto.</p></div>
       <div class="menu-layout">
@@ -44,7 +41,7 @@
         </div>
         <aside class="basket" id="cesta" aria-labelledby="basket-title" tabindex="-1">
           <h3 id="basket-title">Tu carrito</h3>
-          <p class="pickup">Pedido de ejemplo para recoger en el local</p>
+          <form id="fulfill"><label>¿Cómo lo quieres?<select id="mode"><option value="recoger">Para recoger</option><option value="domicilio">A domicilio</option><option value="mesa">Estoy en una mesa</option></select></label><label id="where" hidden><span></span><input id="destination" maxlength="160"></label></form>
           <div id="cart"></div>
           <div class="row between total"><span>Total</span><strong id="total">0,00 €</strong></div>
           <button id="order" disabled>Preparar pedido de ejemplo</button>
@@ -76,7 +73,7 @@
       </div>
     </section>
   </main>
-  <footer class="wrap footer"><p>Marca ficticia · Pedidos y reservas simulados · Foto de Marwan Aboul-Zelof / Unsplash</p><a href="index.html">Ver proyectos</a></footer>
+  <footer class="wrap footer"><p>Marca ficticia · Pedidos y reservas simulados · Foto de Marwan Aboul-Zelof / Unsplash</p><a href="sala.html">Acceso de meseros →</a></footer>
   <dialog id="booking" aria-labelledby="booking-title">
     <form id="bookform">
       <div class="row between"><h2 id="booking-title">Reservar mesa</h2><button type="button" class="secondary" id="close">Cerrar</button></div>
@@ -94,5 +91,6 @@
   <script src="miga.js"></script>
   <script src="miga-polish.js"></script>
   <script src="miga-experience.js"></script>
+  <script src="sculptures.js"></script><script src="service.js"></script>
 </body>
 </html>
